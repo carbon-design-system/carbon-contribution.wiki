@@ -13,7 +13,7 @@ The issue is titled as `Icon name`.
 Include in the description area:
 - Team name
 - Icon name and what it will be used for
-- A Box (or other Cloud) link to your completed Icon Contribution Template Sketch file. Please make sure the permissions are set so anyone can view and download the icon
+- A Box (or other cloud) link to your completed Icon Contribution Template Sketch file. Please make sure the permissions are set so anyone can view and download the icon
 - A close up screenshot of the icon with the pixel grid turned on
 
 ### 3. Carbon review
@@ -28,7 +28,7 @@ Create a .zip file for the entire Icon Contribution template and save it to Box 
 
 ### 6. Create a PR
 
-Make a PR to add the new icon to the [carbon-icons](https://github.com/carbon-design-system/carbon-icons) repo.
+Make a PR to add the new icon to the [carbon-elements](https://github.com/carbon-design-system/carbon-elements) repo.
 If you do not know how to make a PR, view our [instructions](https://github.com/carbon-design-system/design-system-website/wiki/Creating-a-PR). 
 
 Please make sure to include the initial issue number and link in the PR.
